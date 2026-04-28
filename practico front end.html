@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        .contenedor {
+            margin-top: 50px;
+        }
+        img {
+            width: 200px;
+            border-radius: 10px;
+        }
+        a {
+            display: block;
+            margin-top: 15px;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor" id="main">
+        
+        <!-- Encabezado con atributo -->
+        <h1 title="Este es un título">Bienvenido a mi página</h1>
+
+        <!-- Imagen con atributos -->
+        <img src="https://via.placeholder.com/200" alt="Imagen de ejemplo">
+
+        <!-- Enlace con atributos -->
+        <a href="https://www.google.com" target="_blank">Ir a Google</a>
+
+        <!-- Botón con evento -->
+        <button onclick="mostrarMensaje()">Hacé clic</button>
+
+        <!-- Input con atributos -->
+        <br><br>
+        <input type="text" placeholder="Escribí tu nombre" id="nombre">
+
+        <!-- Otro botón -->
+        <button onclick="saludar()">Saludar</button>
+
+    </div>
+
+    <script>
+        function mostrarMensaje() {
+            alert("¡Hiciste clic en el botón!");
+        }
+
+        function saludar() {
+            let nombre = document.getElementById("nombre").value;
+            alert("Hola " + nombre);
+        }
+    </script>
+
+</body>
+</html>
